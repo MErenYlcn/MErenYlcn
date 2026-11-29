@@ -166,7 +166,7 @@ def panel(u, theme, mobile):
             last = first.month
         for d in wk["contributionDays"]:
             n = d["contributionCount"]
-            col = t["cell0"] if n == 0 or mx == 0 else LEVELS[min(3, int(4 * n / (mx + 1)))]
+            col = t["cell0"] if n == 0 or mx == 0 else LEVELS[min(3, int(4 * (n / mx) ** 0.5 - 1e-9))]
             yy = top + d["weekday"] * step
             doc.add(f'<rect x="{x:.1f}" y="{yy:.1f}" width="{cell:.1f}" height="{cell:.1f}" '
                     f'rx="{cell * .22:.1f}" fill="{col}"><title>{d["date"]}: {n}</title></rect>')
