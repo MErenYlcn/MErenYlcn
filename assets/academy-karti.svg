@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260" role="img" aria-label="Rubik Academy: 398+ kullanıcı, 165 kayıtlı hesap, 1.400+ algoritma">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient>
+    <linearGradient id="hl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#facc15"/><stop offset=".5" stop-color="#f97316"/><stop offset="1" stop-color="#ef4444"/></linearGradient>
+    <style>
+      text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+      .f{animation:f .8s ease-out both}
+      @keyframes f{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+      .p{animation:p 2s ease-in-out infinite}
+      @keyframes p{50%{opacity:.45}}
+    </style>
+  </defs>
+  <rect width="480" height="260" rx="16" fill="url(#bg)"/>
+  <text x="28" y="44" font-size="18" font-weight="700" fill="#e2e8f0">⭐ Rubik Academy</text>
+  <text x="452" y="44" font-size="12" fill="#94a3b8" text-anchor="end">rubikacademy.fun</text>
+
+  <g class="f">
+    <text x="28" y="80" font-size="12" fill="#94a3b8">TOPLAM KULLANICI</text>
+    <text x="28" y="132" font-size="56" font-weight="800" fill="url(#hl)">398+</text>
+  </g>
+
+  <g class="f" style="animation-delay:.15s">
+    <text x="250" y="80" font-size="12" fill="#94a3b8">👤 Kayıtlı hesap</text>
+    <text x="250" y="102" font-size="20" font-weight="700" fill="#e2e8f0">165</text>
+    <text x="250" y="128" font-size="12" fill="#94a3b8">📚 Algoritma</text>
+    <text x="250" y="150" font-size="20" font-weight="700" fill="#e2e8f0">1.400+</text>
+  </g>
+
+  <line x1="28" x2="452" y1="172" y2="172" stroke="#334155"/>
+
+  <g class="f" style="animation-delay:.3s">
+    <text x="28" y="198" font-size="12" fill="#94a3b8">🗓️ Geliştirme</text>
+    <text x="28" y="218" font-size="14" font-weight="700" fill="#e2e8f0">9 aydır</text>
+    <text x="28" y="236" font-size="11" fill="#94a3b8">fikir ~2 yıllık</text>
+
+    <text x="200" y="198" font-size="12" fill="#94a3b8">🌐 Dil</text>
+    <text x="200" y="218" font-size="14" font-weight="700" fill="#e2e8f0">Türkçe</text>
+    <text x="200" y="236" font-size="11" fill="#94a3b8">ücretsiz</text>
+
+    <text x="330" y="198" font-size="12" fill="#94a3b8">📱 Android</text>
+    <g class="p"><circle cx="336" cy="213" r="5" fill="#22c55e"/></g>
+    <text x="347" y="218" font-size="14" font-weight="700" fill="#e2e8f0">Kapalı test</text>
+    <text x="330" y="236" font-size="11" fill="#94a3b8">tester aranıyor</text>
+  </g>
+</svg>
