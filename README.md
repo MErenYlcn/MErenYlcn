@@ -1,111 +1,71 @@
-<p align="center">
-  <img src="./assets/banner.svg" alt="M. Eren Yalçın — Rubik Academy" width="100%">
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/harita-m-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/harita-dark.svg">
+  <source media="(max-width: 640px)" srcset="assets/harita-m-light.svg">
+  <img src="assets/harita-light.svg" width="100%" alt="M. Eren Yalçın. Speedcuber ve geliştirici. Türkçe ve ücretsiz bir speedcubing platformu olan Rubik Academy&#x27;yi kuruyorum. Küp: 3x3 tekil (6.73 saniye), CFOP (full OLL + PLL), Roux (sırada Belt ve ZZ). Öğret: Algoritmalar (1.400+ vaka), Antrenörler (tanıma, F2L, TPS), Dersler (sıfırdan öğrenme yolu). Ölç: Akıllı küp (Web Bluetooth), Stackmat (kablolu timer), Mıknatıs, kamera (sensörler, MediaPipe). Yarış: Canlı yarışmalar (evden, aynı karıştırma), Günün karıştırması (günlük sıralama), Rekorlar (tekil, Ao5, Ao12). Kur: Web (HTML, CSS, JavaScript), Veritabanı (Firebase, Firestore), Android (Java, WebView). Göster: 3D küp (Three.js, cubing.js), Küp çözücü (Web Worker), PWA (çevrimdışı çalışır). Otomatikleştir: GitHub Actions (bu profilin kartları), Python (arama dizini, görseller), Git (sürüm kontrolü). Konuş: Türkçe (ana dilim), İngilizce (biliyorum), Almanca (öğreniyorum).">
+</picture>
 </p>
 
-<p align="center">
-  <a href="https://www.rubikacademy.fun"><img src="https://img.shields.io/badge/rubikacademy.fun-f97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Rubik Academy"></a>
-  <a href="https://www.worldcubeassociation.org/persons/2024YALC04"><img src="https://img.shields.io/badge/WCA-2024YALC04-22c55e?style=for-the-badge" alt="WCA profili"></a>
-  <a href="https://www.instagram.com/rubikacademyy"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://www.youtube.com/@rubikacademyy"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="https://www.tiktok.com/@rubikacademyy"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
-  <a href="mailto:rubikacademy.iletisim@gmail.com"><img src="https://img.shields.io/badge/E--posta-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-posta"></a>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/academy-m-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/academy-dark.svg">
+  <source media="(max-width: 640px)" srcset="assets/academy-m-light.svg">
+  <img src="assets/academy-light.svg" width="100%" alt="Rubik Academy (rubikacademy.fun). Türkiye&#x27;de Türkçe speedcubing kaynağı bulmak zor. Bu fikri yaklaşık iki yıl düşündüm, dokuz ay önce kodlamaya başladım. Bugün 398&#x27;den fazla kişinin kullandığı, ücretsiz bir öğrenme ve yarışma platformu. Antrenörler: Seçtiğin vakaları karışık sorar, süreni ve gelişimini kaydeder. PLL, OLL ve CLL tanıma, Cross, X-Cross, F2L, look-ahead ve TPS çalışmaları. Siteye özel timer: Stackmat ve SpeedStacks ile kablolu, akıllı küplerle Bluetooth üzerinden çalışır. Mıknatıs ve kamera modları da var. 1.400+ algoritma: 3x3&#x27;ten Megaminx&#x27;e, Roux&#x27;dan 3BLD&#x27;ye. Her vaka için diyagram, alternatif algoritmalar ve animasyonlu oynatıcı. Canlı ev yarışmaları: Herkes aynı karıştırmayı çözer, sıralama anında güncellenir. Turlar, final ve şampiyon; ilk üçe başarı sertifikası. Küp çözücü: Renkleri gir ya da kamerayla tara, çözümü 3D küp üzerinde adım adım izle. Android uygulaması: Google Play&#x27;e çıkmak üzere, şu an kapalı testte. Test kullanıcısı arıyorum: rubikacademy.iletisim@gmail.com Hakkımda: 17 yaşındayım, lise son sınıftayım. 2020&#x27;den beri küp çözüyorum, WCA ID&#x27;m 2024YALC04. Main küpüm MoYu WeiLong WRM V11 (8 mıknatıs, Ballcore); her WCA kategorisinden toplam 30&#x27;dan fazla küpüm var. Türkçe ve İngilizce biliyorum, Almanca öğreniyorum. İş birliğine açığım, yazman yeterli.">
+</picture>
 </p>
 
-## 🧩 Hakkımda
-
-```js
-const eren = {
-  ad:        "M. Eren Yalçın",
-  yas:       17,                       // lise son sınıf 🎓
-  kup:       "2020'den beri speedcuber",
-  proje:     "Rubik Academy 🧊",
-  amac:      "Türkçe speedcubing içeriğini herkes için ücretsiz yapmak",
-  diller:    ["Türkçe", "English", "Deutsch (öğreniyorum)"],
-  isbirligi: true,                     // 🤝 bana yazabilirsin!
-};
-```
-
-## 🧊 Küp & ⭐ Rubik Academy
-
-<p align="center">
-  <a href="https://www.worldcubeassociation.org/persons/2024YALC04"><img src="./assets/kup-karti.svg" alt="Küp profilim: 3x3 en iyi tekil 6.73, CFOP, main MoYu WRM V11" width="49%"></a>
-  <a href="https://www.rubikacademy.fun"><img src="./assets/academy-karti.svg" alt="Rubik Academy: 398+ kullanıcı, 165 kayıtlı hesap, 1.400+ algoritma" width="49%"></a>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/teknoloji-m-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/teknoloji-dark.svg">
+  <source media="(max-width: 640px)" srcset="assets/teknoloji-m-light.svg">
+  <img src="assets/teknoloji-light.svg" width="100%" alt="Teknolojiler. Diller: JavaScript, HTML, CSS, Java, Python. Web ve veri: Firebase, Three.js, PWA, Web Bluetooth. Mobil: Android, Android Studio, Google Play. Araçlar: Git, GitHub, GitHub Actions, Chrome.">
+</picture>
 </p>
 
-> 💡 **Neden Rubik Academy?** Türkiye'de Türkçe speedcubing kaynağı bulmak çok zor. Bu fikri yaklaşık 2 yıl kafamda taşıdım, 9 ay önce de kodlamaya başladım. Şimdi herkesin küpü sıfırdan öğrenip hızını geliştirebileceği ücretsiz bir platform.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**📚 1.400+ algoritma**<br>
-<sub>3x3 (OLL, PLL, F2L, COLL, ZBLL…), Roux, OH, 3BLD, 2x2, 4x4, 5x5, Pyraminx, Skewb, Megaminx, Square-1</sub>
-
-**🎯 Antrenörler** ⭐<br>
-<sub>Algoritma, PLL/OLL/CLL tanıma, Cross, X-Cross, F2L, look-ahead ve TPS</sub>
-
-**⏱️ Rubik Academy timer** ⭐<br>
-<sub>Siteye özel: Stackmat / SpeedStacks, Bluetooth akıllı küp, mıknatıs ve kamera desteği</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**🏆 Canlı ev yarışmaları**<br>
-<sub>Herkes aynı karıştırmayı çözer, sıralama anında güncellenir, ilk 3'e sertifika</sub>
-
-**🤖 Küp çözücü**<br>
-<sub>Renkleri gir ya da kamerayla tara, çözümü adım adım 3D izle</sub>
-
-**📅 Günün karıştırması**<br>
-<sub>Her gün yeni karıştırma ve günlük sıralama</sub>
-
-</td>
-</tr>
-</table>
-
-> [!TIP]
-> **📱 Android uygulaması kapalı testte. Test kullanıcısı arıyorum!**
-> Katılmak istersen [rubikacademy.iletisim@gmail.com](mailto:rubikacademy.iletisim@gmail.com) adresine yaz.
-
-## 🛠️ Teknolojiler
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,firebase,java,androidstudio,python,git,github&perline=9" alt="HTML, CSS, JavaScript, Firebase, Java, Android Studio, Python, Git, GitHub">
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/generated/github-m-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/github-dark.svg">
+  <source media="(max-width: 640px)" srcset="assets/generated/github-m-light.svg">
+  <img src="assets/generated/github-light.svg" width="100%" alt="GitHub istatistikleri: son 1 yıldaki katkılar, seriler, commit sayısı, diller ve katkı grafiği.">
+</picture>
 </p>
 
-## 📊 GitHub
-
-<p align="center">
-  <img src="./assets/generated/stats.svg" alt="GitHub istatistikleri" width="49%">
-  <img src="./assets/generated/langs.svg" alt="En çok kullanılan diller" width="49%">
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/snake-dark.svg">
+  <img src="assets/generated/snake-light.svg" width="100%" alt="Katkı grafiğindeki kareleri yiyen yılan animasyonu">
+</picture>
 </p>
 
-<p align="center">
-  <img src="./assets/generated/contrib.svg" alt="Katkı grafiği" width="99%">
+<p>
+<a href="https://www.rubikacademy.fun"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-web-dark.svg"><img src="assets/link-web-light.svg" width="270" alt="rubikacademy.fun"></picture></a>
+<a href="https://www.instagram.com/rubikacademyy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-instagram-dark.svg"><img src="assets/link-instagram-light.svg" width="270" alt="@rubikacademyy"></picture></a>
+<a href="https://www.youtube.com/@rubikacademyy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-youtube-dark.svg"><img src="assets/link-youtube-light.svg" width="270" alt="@rubikacademyy"></picture></a>
+<a href="https://www.tiktok.com/@rubikacademyy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-tiktok-dark.svg"><img src="assets/link-tiktok-light.svg" width="270" alt="@rubikacademyy"></picture></a>
+<a href="mailto:rubikacademy.iletisim@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-mail-dark.svg"><img src="assets/link-mail-light.svg" width="339" alt="rubikacademy.iletisim@gmail.com"></picture></a>
 </p>
 
-<p align="center">
-  <img src="./assets/generated/snake.svg" alt="Katkıları yiyen yılan" width="99%">
-</p>
+
 
 <details>
-<summary><b>🇬🇧 English</b></summary>
+<summary><b>English</b></summary>
 
 <br>
 
-Hi! I'm **M. Eren Yalçın**, a 17-year-old high school senior from Türkiye, a speedcuber since 2020 and the founder of **[Rubik Academy](https://www.rubikacademy.fun)**.
+Hi! I'm **M. Eren Yalçın**, a 17-year-old high school senior from Türkiye, a speedcuber since 2020 and the founder of **[Rubik Academy](https://www.rubikacademy.fun)**, a free speedcubing platform in Turkish.
 
-- ⏱️ 3x3 best single: **6.73** · CFOP (full OLL/PLL), also know Roux, learning Belt & ZZ next
-- 🏅 WCA ID: [2024YALC04](https://www.worldcubeassociation.org/persons/2024YALC04) · Main: MoYu WeiLong WRM V11 (8-magnet, Ballcore) · 30+ cubes
-- 💡 Speedcubing content in Turkish is hard to find, so I'm building a free platform for it: **1,400+ algorithms**, trainers, a custom timer, live online competitions and a cube solver. **398+ users so far.**
-- 📱 The Android app is in closed testing. **Testers wanted!** Email [rubikacademy.iletisim@gmail.com](mailto:rubikacademy.iletisim@gmail.com).
-- 🌍 Turkish · English · German *(learning)*
-- 🤝 Open to collaboration!
+- ⏱️ 3x3 best single **6.73** · CFOP (full OLL/PLL), also Roux; Belt and ZZ are next
+- 🏅 WCA ID [2024YALC04](https://www.worldcubeassociation.org/persons/2024YALC04) · main: MoYu WeiLong WRM V11 (8-magnet, Ballcore) · 30+ cubes across every WCA event
+- 💡 Turkish speedcubing content is hard to find, so I'm building it: **1,400+ algorithms**, trainers, a custom timer (Stackmat, Bluetooth smart cubes, magnet and camera modes), live online competitions and a cube solver. **398+ users so far.**
+- 📱 The Android app is in closed testing. **Testers wanted:** rubikacademy.iletisim@gmail.com
+- 🌍 Turkish · English · German *(learning)* · 🤝 open to collaboration
 
 </details>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MErenYlcn&style=flat-square&color=f97316&label=Profil+g%C3%B6r%C3%BCnt%C3%BClenme" alt="Profil görüntülenme">
-  <br>
-  <sub><i>"Her çözüm bir karıştırmayla başlar."</i> 🧊</sub>
-</p>
+
+
+<p align="right"><a href="https://www.worldcubeassociation.org/persons/2024YALC04"><sub>WCA · 2024YALC04</sub></a></p>

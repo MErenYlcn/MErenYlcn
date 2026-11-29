@@ -1,0 +1,82 @@
+{
+ "android": {
+  "title": "Android",
+  "hex": "#34A853"
+ },
+ "androidstudio": {
+  "title": "Android Studio",
+  "hex": "#3DDC84"
+ },
+ "bluetooth": {
+  "title": "Bluetooth",
+  "hex": "#0082FC"
+ },
+ "css3": {
+  "title": "CSS3",
+  "hex": "#1572B6"
+ },
+ "firebase": {
+  "title": "Firebase",
+  "hex": "#DD2C00"
+ },
+ "git": {
+  "title": "Git",
+  "hex": "#F05032"
+ },
+ "github": {
+  "title": "GitHub",
+  "hex": "#181717"
+ },
+ "githubactions": {
+  "title": "GitHub Actions",
+  "hex": "#2088FF"
+ },
+ "gmail": {
+  "title": "Gmail",
+  "hex": "#EA4335"
+ },
+ "googlechrome": {
+  "title": "Google Chrome",
+  "hex": "#4285F4"
+ },
+ "googleplay": {
+  "title": "Google Play",
+  "hex": "#414141"
+ },
+ "html5": {
+  "title": "HTML5",
+  "hex": "#E34F26"
+ },
+ "instagram": {
+  "title": "Instagram",
+  "hex": "#FF0069"
+ },
+ "javascript": {
+  "title": "JavaScript",
+  "hex": "#F7DF1E"
+ },
+ "openjdk": {
+  "title": "OpenJDK",
+  "hex": "#000000"
+ },
+ "pwa": {
+  "title": "PWA",
+  "hex": "#5A0FC8"
+ },
+ "python": {
+  "title": "Python",
+  "hex": "#3776AB"
+ },
+ "threedotjs": {
+  "title": "Three.js",
+  "hex": "#000000"
+ },
+ "tiktok": {
+  "title": "TikTok",
+  "hex": "#000000"
+ },
+ "youtube": {
+  "title": "YouTube",
+  "hex": "#FF0000"
+ }
+}
