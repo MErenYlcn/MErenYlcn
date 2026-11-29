@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Eren Yalçın — Rubik Academy">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="M. Eren Yalçın — Rubik Academy">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0f172a"/>
@@ -29,8 +29,8 @@
 
   <g class="t fade">
     <text x="70" y="115" font-size="22" fill="#94a3b8">Merhaba, ben 👋</text>
-    <text x="70" y="175" font-size="58" font-weight="800" fill="url(#txt)">Eren Yalçın</text>
-    <text x="70" y="220" font-size="22" fill="#e2e8f0">Speedcuber · Web &amp; Android geliştirici · Rubik Academy kurucusu</text>
+    <text x="70" y="175" font-size="58" font-weight="800" fill="url(#txt)">M. Eren Yalçın</text>
+    <text x="70" y="220" font-size="22" fill="#e2e8f0">Speedcuber · 3x3 tekil 6.73 · Rubik Academy kurucusu</text>
   </g>
 
   <!-- rotating 3x3 face -->
