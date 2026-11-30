@@ -106,8 +106,8 @@ def panel(u, theme, mobile):
     cur, longest = streaks(days)
     stats = [
         (fmt(cal["totalContributions"]), "katkı, son 1 yıl"),
-        (str(cur), "günlük seri"),
-        (str(longest), "en uzun seri"),
+        (f"{cur} gün", "güncel seri"),
+        (f"{longest} gün", "en uzun seri"),
         (fmt(cc["totalCommitContributions"] + cc["restrictedContributionsCount"]), "commit"),
     ]
     langs = languages(u)
@@ -119,16 +119,18 @@ def panel(u, theme, mobile):
     stamp = dt.datetime.now(dt.timezone(dt.timedelta(hours=3))).strftime("%d.%m.%Y")
     doc.text(W, 40, f"güncellendi {stamp}", 13, mono=True, fill=t["muted"], anchor="end")
     y = 66
-    doc.add(f'<path d="M0 {y}H{W}" stroke="{t["line"]}"/>')
     per = 2 if mobile else 4
-    cw = W / per
+    gap, ch = 12, 92
+    cw = (W - (per - 1) * gap) / per
+    accents = ["#f97316", "#22c55e", "#3b82f6", "#ef4444"]
     for i, (num, lab) in enumerate(stats):
         r, c = divmod(i, per)
-        sx, sy = c * cw, y + 54 + r * 60
-        w = doc.text(sx, sy, num, 38, 800, t["text"])
-        doc.text(sx + w + 12, sy, lab, 14, mono=True, fill=t["muted"])
-    y += 54 + (len(stats) // per - 1) * 60 + 26
-    doc.add(f'<path d="M0 {y}H{W}" stroke="{t["line"]}"/>')
+        x, yy = c * (cw + gap), y + r * (ch + gap)
+        doc.add(f'<rect x="{x + .5:.1f}" y="{yy + .5:.1f}" width="{cw - 1:.1f}" height="{ch - 1}" rx="10" fill="{t["card"]}" stroke="{t["line"]}"/>')
+        doc.add(f'<path d="M{x + .5:.1f} {yy + 12:.1f}v{ch - 24}" stroke="{accents[i]}" stroke-width="3" stroke-linecap="round"/>')
+        doc.text(x + 22, yy + 50, num, 36, 800, t["text"])
+        doc.text(x + 22, yy + 76, lab, 14, 400, t["muted"])
+    y += (len(stats) // per) * (ch + gap) - gap
 
     # dil çubuğu
     if langs:
